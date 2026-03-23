@@ -1,0 +1,218 @@
+{
+  "English Grammar": {
+    "topics": [
+      {
+        "title": "Module 1 — Basic Tenses",
+        "formula": "Present: Subject + V1(s/es) | Past: Subject + V2 | Future: Subject + will + V1",
+        "example": "She writes daily. She wrote yesterday. She will write tomorrow."
+      },
+      {
+        "title": "Module 2 — Articles",
+        "formula": "Use 'a' before consonant sound, 'an' before vowel sound, 'the' for specific nouns",
+        "example": "an apple, a university, the sun"
+      },
+      {
+        "title": "Module 3 — Prepositions",
+        "formula": "Place/time prepositions: in, on, at; movement: to, across, through",
+        "example": "He is at home, on Monday, in 2026."
+      },
+      {
+        "title": "Module 4 — Voice",
+        "formula": "Active → Passive: Object + be-form + V3 + by + subject",
+        "example": "They wrote a letter. → A letter was written by them."
+      },
+      {
+        "title": "Module 5 — Comparatives",
+        "formula": "Comparative: adjective + er / more + adjective; Superlative: adjective + est / most + adjective",
+        "example": "Riya is taller than Neha. This is the best book."
+      },
+      {
+        "title": "Module 6 — Conjunctions",
+        "formula": "Join words/clauses using and, but, or, because, although",
+        "example": "I was tired, but I finished the task."
+      },
+      {
+        "title": "Module 7 — Sentence Correction",
+        "formula": "Check subject-verb agreement, tense consistency, and article/preposition usage",
+        "example": "He don't like tea. → He doesn't like tea."
+      },
+      {
+        "title": "Module 8 — Direct & Indirect Speech",
+        "formula": "Tense/person often shift in reported speech; question/command forms change structure",
+        "example": "He said, 'I am busy.' → He said that he was busy."
+      },
+      {
+        "title": "Module 9 — Question Tags",
+        "formula": "Positive statement takes negative tag and vice versa",
+        "example": "You are ready, aren't you?"
+      },
+      {
+        "title": "Module 10 — Mixed Practice",
+        "formula": "Blend grammar skills: tense, voice, articles, prepositions, and correction",
+        "example": "By next year, I will have completed this course."
+      }
+    ]
+  },
+  "Aptitude": {
+    "topics": [
+      {
+        "title": "Module 1 — Basic Arithmetic",
+        "formula": "BODMAS, squares, cubes, and basic operations",
+        "example": "12² = 144, 45 ÷ 5 = 9"
+      },
+      {
+        "title": "Module 2 — Percentages",
+        "formula": "Percentage = (Part/Whole) × 100",
+        "example": "20% of 150 = 30"
+      },
+      {
+        "title": "Module 3 — Ratio & Proportion",
+        "formula": "a:b = c:d ⇒ ad = bc",
+        "example": "24:36 simplifies to 2:3"
+      },
+      {
+        "title": "Module 4 — Profit & Loss",
+        "formula": "Profit = SP − CP; Profit% = (Profit/CP) × 100",
+        "example": "CP 500, SP 600 ⇒ Profit 100 (20%)"
+      },
+      {
+        "title": "Module 5 — Time & Work",
+        "formula": "Work done = Rate × Time; one-day work adds for combined work",
+        "example": "A in 12 days and B in 6 days ⇒ together in 4 days"
+      },
+      {
+        "title": "Module 6 — Speed Distance Time",
+        "formula": "Speed = Distance/Time",
+        "example": "150 km in 3 h ⇒ 50 km/h"
+      },
+      {
+        "title": "Module 7 — Simple Interest",
+        "formula": "SI = (P × R × T) / 100",
+        "example": "P=1000, R=10, T=2 ⇒ SI=200"
+      },
+      {
+        "title": "Module 8 — Compound Interest",
+        "formula": "Amount = P(1 + R/100)^T; CI = Amount − Principal",
+        "example": "1000 at 10% for 2 years ⇒ Amount 1210, CI 210"
+      },
+      {
+        "title": "Module 9 — Mixtures & Allegations",
+        "formula": "Use weighted average / alligation ratio for concentration mixtures",
+        "example": "30% and 50% mixed equally gives 40%"
+      },
+      {
+        "title": "Module 10 — Mixed Quantitative",
+        "formula": "Revision of HCF, LCM, average, algebra, fractions",
+        "example": "HCF(12,18)=6 and LCM(8,12)=24"
+      }
+    ]
+  },
+  "Logical & Reasoning": {
+    "topics": [
+      {
+        "title": "Module 1 — Number Series",
+        "formula": "Find step pattern: +, −, ×, ÷, powers, or alternating rules",
+        "example": "2, 4, 8, 16, 32"
+      },
+      {
+        "title": "Module 2 — Analogy",
+        "formula": "Apply the same relation from first pair to second pair",
+        "example": "Bird : Nest :: Bee : Hive"
+      },
+      {
+        "title": "Module 3 — Odd One Out",
+        "formula": "Select the item that does not fit category/pattern",
+        "example": "Apple, Mango, Banana, Carrot → Carrot"
+      },
+      {
+        "title": "Module 4 — Coding & Decoding",
+        "formula": "Identify letter/number shift pattern",
+        "example": "PEN → QFO (each letter +1)"
+      },
+      {
+        "title": "Module 5 — Blood Relations",
+        "formula": "Draw a family tree and resolve generation links",
+        "example": "Mother's brother = Uncle"
+      },
+      {
+        "title": "Module 6 — Direction Sense",
+        "formula": "Track turns from current orientation and map final direction",
+        "example": "Face North, turn right → East"
+      },
+      {
+        "title": "Module 7 — Logical Statements",
+        "formula": "Use basic syllogism: all/some/no statements",
+        "example": "All cats are animals; Tom is a cat → Tom is an animal"
+      },
+      {
+        "title": "Module 8 — Puzzle Reasoning",
+        "formula": "Use arrangement and elimination clues systematically",
+        "example": "A is left of B and right of C → C A B"
+      },
+      {
+        "title": "Module 9 — Data Sufficiency",
+        "formula": "Check whether given statements are enough to conclude",
+        "example": "x > y > z is enough to conclude x > z"
+      },
+      {
+        "title": "Module 10 — Mixed Reasoning",
+        "formula": "Combine series, logic, coding, and ranking in one set",
+        "example": "1,1,2,3,5,8 follows Fibonacci pattern"
+      }
+    ]
+  },
+  "General Knowledge": {
+    "topics": [
+      {
+        "title": "Module 1 — Geography",
+        "formula": "Focus on capitals, rivers, mountains, and countries",
+        "example": "Capital of France is Paris"
+      },
+      {
+        "title": "Module 2 — Science",
+        "formula": "Cover basic physics, biology, chemistry, and nature facts",
+        "example": "Red Planet is Mars"
+      },
+      {
+        "title": "Module 3 — History",
+        "formula": "Include inventions, major events, and notable figures",
+        "example": "Titanic sank in 1912"
+      },
+      {
+        "title": "Module 4 — Indian Polity",
+        "formula": "Parliament, Constitution basics, and constitutional bodies",
+        "example": "Lok Sabha is the lower house"
+      },
+      {
+        "title": "Module 5 — World Facts",
+        "formula": "Continents, oceans, deserts, languages, and global records",
+        "example": "Largest ocean is Pacific Ocean"
+      },
+      {
+        "title": "Module 6 — Important Inventions",
+        "formula": "Match invention to inventor",
+        "example": "Telephone was invented by Alexander Graham Bell"
+      },
+      {
+        "title": "Module 7 — Famous Personalities",
+        "formula": "Identify key people and their contributions",
+        "example": "Mona Lisa was painted by Leonardo da Vinci"
+      },
+      {
+        "title": "Module 8 — National Symbols",
+        "formula": "Learn national symbols of India",
+        "example": "National flower of India is Lotus"
+      },
+      {
+        "title": "Module 9 — Current GK Basics",
+        "formula": "General awareness facts commonly asked in entry exams",
+        "example": "Human body's largest organ is skin"
+      },
+      {
+        "title": "Module 10 — Mixed GK",
+        "formula": "Mixed revision across geography, science, history, and culture",
+        "example": "Currency of Japan is Yen"
+      }
+    ]
+  }
+}
